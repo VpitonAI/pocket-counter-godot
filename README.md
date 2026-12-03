@@ -16,7 +16,7 @@ Download the **demo ZIP** from the [latest release](https://github.com/VpitonAI/
 | 6 | Confirm a sale |
 | R | Play one of the six at random |
 
-Each numbered pad plays one original take. **R** demonstrates the selection rule across all six sounds. The six WAV sources are stereo 48 kHz, 24-bit PCM. The complete *Pocket Counter — Inventory & Shop Foley* library has three takes for each of 24 gestures.
+Each numbered pad plays one original take. **R** demonstrates the selection rule across all six sounds. The six WAV sources are stereo 48 kHz, 24-bit PCM. The complete *Pocket Counter — Inventory & Shop Foley* library has three takes for each of 24 gestures. [Hear the collection](https://pocket-counter.vincentpiton.workers.dev/)
 
 ## Use the player in a project
 
