@@ -1,0 +1,20 @@
+POCKET COUNTER
+Audio asset license, edition 1.0
+
+The provider of this sound library grants its recipient a perpetual,
+worldwide, non-exclusive, royalty-free license to use and modify the
+included audio in any number of commercial or noncommercial games, apps,
+films, videos, streams, podcasts and other finished creative projects.
+The license covers both the complete edition and the free sampler.
+
+You may edit, layer, convert and embed the sounds. You may share the
+source files with teammates or contractors working on your project
+as needed to make it. You may deliver the resulting finished project
+to a client, distribute it publicly and sell it. Credit is optional.
+
+Standalone resale, sublicensing and redistribution of the sound files,
+including modified versions offered as stock audio or as a sample library,
+are excluded from this license. A client or collaborator who wants the
+source files for an unrelated project can obtain their own copy.
+
+All rights in the library beyond this grant are reserved by their holders.
