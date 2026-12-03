@@ -2,6 +2,8 @@
 
 Play inventory and shop sounds by action name. Give an action two or more different audio streams and the player chooses a different stream on the next trigger. Rapid clicks can overlap. The voice pool reuses its oldest player when it reaches the limit.
 
+![The Godot demo shows six playable shop sounds, with the Three coins button selected and its playback confirmed below the controls.](docs/preview.png)
+
 ## Try the sound shelf
 
 Download the **demo ZIP** from the [latest release](https://github.com/VpitonAI/pocket-counter-godot/releases/latest), extract it, import `project.godot` and press **F5**. The example was tested with Godot 4.6.2.
