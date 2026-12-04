@@ -18,7 +18,7 @@ Download the **demo ZIP** from the [latest release](https://github.com/VpitonAI/
 | 6 | Confirm a sale |
 | R | Play one of the six at random |
 
-Each numbered pad plays one original take. **R** demonstrates the selection rule across all six sounds. The six WAV sources are stereo 48 kHz, 24-bit PCM. The complete *Pocket Counter — Inventory & Shop Foley* library has three takes for each of 24 gestures. [Hear the collection](https://sounds.pitonrecords.com/)
+Each numbered pad plays one take from the free sampler. **R** shuffles all six sounds and skips the one it just played. The five material sounds use edited recordings. The sixth is a designed sale confirmation cue. All six WAVs are stereo 48 kHz, 24-bit PCM. The complete *Pocket Counter — Inventory & Shop Foley* library has three takes for each of 24 gestures. [Hear the collection](https://sounds.pitonrecords.com/)
 
 ## Use the player in a project
 
@@ -51,6 +51,6 @@ The included test loads the six WAVs, triggers the pads and keyboard controls, a
 
 ## Licenses and production
 
-The GDScript and project documentation use the [MIT license](LICENSE). The author's six demo WAVs have a [separate commercial-use license](demo/audio/LICENSE.txt). You can embed them in commercial games and modify them. The license reserves standalone redistribution of the audio.
+The GDScript and project documentation use the [MIT license](LICENSE). The six finished demo WAVs have a [separate audio license](demo/audio/LICENSE.txt). You can edit and embed them in commercial games. The underlying recordings retain their CC0 or public-domain terms.
 
-The code and sounds were created with AI assistance. The WAVs were synthesized procedurally for *Pocket Counter*. The sound shelf contains no third-party recordings.
+The [audio credits](demo/audio/SOURCES.txt) identify the source recordings, their creators and their licenses. The project used AI assistance for implementation, sound editing, synthesis and documentation.

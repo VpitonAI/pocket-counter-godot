@@ -24,6 +24,9 @@ func _run() -> void:
 		var gesture := player.gestures[i]
 		var sample := player.play_gesture(gesture.id)
 		_check(sample is AudioStreamWAV, "A WAV should play for %s." % gesture.id)
+		if sample is AudioStreamWAV:
+			_check(sample.stereo and sample.mix_rate == 48000, "Expected a stereo 48 kHz import.")
+			_check(sample.format == AudioStreamWAV.FORMAT_16_BITS, "Expected uncompressed PCM in Godot.")
 		_check(sample.get_length() > 0.1, "Expected an audible-length sample.")
 		_check(player.play_gesture(gesture.id) == sample, "A one-take gesture must retrigger.")
 

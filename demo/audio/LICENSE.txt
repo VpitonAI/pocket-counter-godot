@@ -1,5 +1,5 @@
 POCKET COUNTER
-Audio asset license, edition 1.0
+Audio asset license, edition 1.1
 
 The provider of this sound library grants its recipient a perpetual,
 worldwide, non-exclusive, royalty-free license to use and modify the
@@ -17,4 +17,7 @@ including modified versions offered as stock audio or as a sample library,
 are excluded from this license. A client or collaborator who wants the
 source files for an unrelated project can obtain their own copy.
 
-All rights in the library beyond this grant are reserved by their holders.
+These terms cover the provider's original sound design and arrangement.
+Underlying recordings retain their original CC0 dedication or public-domain
+status. You may obtain and use those recordings independently under their
+original terms. SOURCES.txt identifies their creators and original pages.

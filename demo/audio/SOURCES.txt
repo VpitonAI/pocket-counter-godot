@@ -1,0 +1,67 @@
+POCKET COUNTER 1.1  |  SOURCE RECORDINGS
+
+The sound design uses licensed recordings for the object movements.
+Menu cues use original contact synthesis. Each file is a 48 kHz,
+24-bit stereo PCM delivery master. Some source recordings were
+mono, 16-bit or compressed. Native mono is preserved in the mix.
+The provenance and license of each underlying source follow.
+
+syncopika-coins.wav
+  Creator: syncopika
+  Source: https://opengameart.org/content/coin-sounds
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_14_coins_counted_A
+
+vehicle-coin-spin-fall.wav
+  Creator: Vehicle (Jan Schupke)
+  Source: https://opengameart.org/content/fantasy-accessory-sfx-library
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_14_coins_counted_A
+
+fsd-233715-wine-and-shot-glasses.wav
+  Creator: beansqueso31
+  Source: https://freesound.org/people/beansqueso31/sounds/233715/
+  License: CC0-1.0  http://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_09_potion_vial_set_A
+
+vial-glass-small-drop-01.wav
+  Creator: Vehicle (Jan Schupke)
+  Source: https://opengameart.org/content/fantasy-accessory-sfx-library
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_09_potion_vial_set_A
+
+starninjas-page-01.ogg
+  Creator: StarNinjas
+  Source: https://opengameart.org/content/10-book-page-flips
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_05_ledger_page_turn_A
+
+blanket-movement-5.wav
+  Creator: OwlishMedia
+  Source: https://opengameart.org/content/sound-effects-pack
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_17_canvas_pouch_open_A
+
+wood-bowl-put-wood-01.wav
+  Creator: Vehicle
+  Source: https://opengameart.org/content/fantasy-accessory-sfx-library
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_01_wooden_tray_set_A
+
+wood-bowl-put-wood-06.wav
+  Creator: Vehicle
+  Source: https://opengameart.org/content/fantasy-accessory-sfx-library
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_01_wooden_tray_set_A
+
+wood-bowl-put-wood-08.wav
+  Creator: Vehicle
+  Source: https://opengameart.org/content/fantasy-accessory-sfx-library
+  License: CC0-1.0  https://creativecommons.org/publicdomain/zero/1.0/
+  Used in: PC_09_potion_vial_set_A
+
+FSD50K: An Open Dataset of Human-Labeled Sound Events.
+Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font & Xavier Serra.
+Collection: https://zenodo.org/records/4060432 (CC BY 4.0).
+Individual recording licenses are listed above.
+
