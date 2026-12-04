@@ -6,4 +6,4 @@ The **Max Voices** property limits overlapping one-shots. Configure **Bus** and 
 
 Code is MIT-licensed. The optional demo project and six sounds are available in the [project releases](https://github.com/VpitonAI/pocket-counter-godot/releases).
 
-The full sound library contains 24 inventory and shop gestures with three takes each. [Preview Pocket Counter](https://pocket-counter.vincentpiton.workers.dev/)
+The full sound library contains 24 inventory and shop gestures with three takes each. [Preview Pocket Counter](https://sounds.pitonrecords.com/)
